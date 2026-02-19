@@ -1,0 +1,35 @@
+backend: claude          # "claude" or "ollama"
+
+claude:
+  api_key: ""            # Set via install.sh or edit directly
+  model: "claude-sonnet-4-6"
+  max_tokens: 8192
+
+ollama:
+  host: "http://localhost:11434"
+  model: "codestral"
+
+tools:
+  timeout_default: 300   # seconds per tool execution
+  max_parallel: 3        # max concurrent tool executions
+  workspace: "/tmp/aimal_workspace"
+
+session:
+  auto_save: true
+  save_interval: 60      # seconds between auto-saves
+  sessions_dir: "sessions/"
+
+reports:
+  output_dir: "reports/"
+  include_raw_output: false
+
+apis:
+  shodan_key: ""
+  virustotal_key: ""
+  censys_id: ""
+  censys_secret: ""
+  hibp_key: ""
+
+logging:
+  level: "INFO"
+  file: "aimal.log"

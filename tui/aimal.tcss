@@ -1,0 +1,67 @@
+/* AIMAL TUI Layout Stylesheet */
+
+Screen {
+    background: #0d1117;
+    layout: vertical;
+}
+
+Header {
+    height: 1;
+    background: #1a1a2e;
+    color: #00d4ff;
+}
+
+Footer {
+    height: 1;
+    background: #1a1a2e;
+    color: #666;
+}
+
+#output-pane {
+    height: 60%;
+    border: solid #00d4ff;
+    background: #0d1117;
+    padding: 0 1;
+    overflow-y: scroll;
+}
+
+#bottom-row {
+    height: 40%;
+    layout: horizontal;
+}
+
+#chat-pane {
+    width: 60%;
+    border: solid #4040ff;
+    background: #0d1117;
+    layout: vertical;
+}
+
+#conversation-log {
+    height: 1fr;
+    background: #0d1117;
+    padding: 0 1;
+    overflow-y: scroll;
+    scrollbar-gutter: stable;
+}
+
+#prompt-input {
+    dock: bottom;
+    height: 3;
+    background: #111122;
+    border: solid #333388;
+    color: #ffffff;
+    padding: 0 1;
+}
+
+#prompt-input:focus {
+    border: solid #6666ff;
+}
+
+#status-pane {
+    width: 40%;
+    border: solid #ffaa00;
+    background: #0d1117;
+    padding: 0 1;
+    overflow-y: scroll;
+}
